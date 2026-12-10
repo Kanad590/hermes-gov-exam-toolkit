@@ -36,7 +36,7 @@ Run a quick Python script via terminal/execute_code to scan ALL active mistake l
 - Read matched Concept Guides completely (`read_file`) to confirm exact lines before citing. Never list a Mistake Book or Anxiety Log as the Concept Guide.
 
 ### Step 3 — Expert Diagnostic Output Format (Bengali Script + English Numerals)
-1. **📊 Executive Forensics Snapshot (3 lines max):** Total entries scanned, top 80/20 score-leak cluster (Pareto impact), and biggest negative-marking / skip ROI bleed.
+1. **🧭 নেভিগেশন ও স্ক্যান স্কোপ (2 lines max):** স্ক্যান করা ফাইল/বিষয়ের দ্রুত সূচি।
 2. **🎯 Prioritized Root-Cause Matrix (6 Columns):**
    `| Priority | Root-Cause Cluster & Bucket | NEA Hurdle (ঠিক কোথায় ভাঙছে) | Faulty Mental Model → Prevention Cue | কনসেপ্ট গাইড পাথ | Status |`
    - Sort strictly: `P1` (Repeat Offender / High-Confidence Misconception) → `P2` (High-Weight Concept Void) → `P3` (Execution / Anxiety Skip).
@@ -44,6 +44,7 @@ Run a quick Python script via terminal/execute_code to scan ALL active mistake l
    - **Step 1 (Targeted Repair — 10 min):** Exact section of the Concept Guide + 1 contrast rule (`X vs Y`) to kill the misconception.
    - **Step 2 (Interleaved Micro-Drill):** 3–5 fresh/changed-number questions mixing the weak trigger with normal questions.
    - **Step 3 (Delayed Transfer Gate — 48h):** Closed-note retest rule required to flip status from `🔴 Open` → `🟢 Resolved`.
+4. **📊 চূড়ান্ত সারমর্ম ও সিদ্ধান্ত (Executive Forensics Verdict — AT THE END):** পুরো বিশ্লেষণের পর শেষে মোট এন্ট্রি, শীর্ষ `80/20` স্কোর-লিক ক্লাস্টার, নেগেটিভ-মার্কিং ইমপ্যাক্ট ও তাৎক্ষণিক অ্যাকশন সিদ্ধান্ত।
 
 ## User-Requested Output Format
 When Kanad asks for audit tables, produce exactly two compact Markdown tables in chat (no callouts around them) with priority tags:

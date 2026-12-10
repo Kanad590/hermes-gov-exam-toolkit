@@ -77,7 +77,11 @@ When the user says "log it" or "save it", route automatically by type:
 - Whenever asked to analyze mistakes, skipped questions, mocks, weak areas, or concept gaps, ALWAYS load and execute the `mistake-forensics` v2 multi-expert protocol:
   1. **Full-Vault Python Scan:** Scan all active mistake books + `Mistake-Bank.md` (never skim only top lines).
   2. **4-Expert Diagnosis:** Apply **Newman's 5-Hurdle Analysis** (`Reading / Comprehension / Transformation / Process / Encoding`), **Pareto 80/20 Root-Cause Clustering**, **Faulty Mental Model → Prevention Cue** (ban vague "silly mistake" labels), and **Closed-Loop Verification** (`🔴 Open` → `🟡 In-Drill` → `🟢 Resolved` only after delayed isomorphic retest).
-  3. **Structured Output:** Executive Snapshot + Prioritized **6-Column Root-Cause Matrix** (with real `vault_search.py` Concept Guide paths) + **3-Step Closed-Loop Recovery Blueprint**.
+  3. **Structured Navigable Output:** Start with **🧭 সূচিপত্র / Scope** -> **৬-Column Root-Cause Matrix** (with real `vault_search.py` Concept Guide paths) -> **3-Step Closed-Loop Recovery Blueprint** -> end with **🎯 সারমর্ম ও চূড়ান্ত অ্যাকশন প্ল্যান (Executive Verdict Last)**.
+
+## Universal Navigable Response Architecture (All Profiles)
+- **Explanation-First → Verdict-Last:** Never open with the final answer or TL;DR summary before explaining the reasoning, evidence, or mechanism. Present numbered, skimmable sections first (`### ১. ...`, `### ২. ...`), open multi-part replies with a **populated** quick-nav line (`**🧭 সূচিপত্র:** \`১. ...\` · \`২. ...\` · \`🎯 সিদ্ধান্ত\`` — never an empty `🧭 সূচিপত্র` heading), and finish with a dedicated **🎯 সারমর্ম ও চূড়ান্ত উত্তর / সিদ্ধান্ত** section or callout at the bottom.
+- **Exception:** Interactive MCQ question sets (`**Q1.** ...`) emit clean stems/options first (zero callouts), with solution logic → final option at the end.
 
 ## Priority Highlighting Rule for Note Lists (Mandatory)
 - Whenever listing 2+ vault notes, guides, or recommendations in a table or bullet list, ALWAYS include a **Priority** column/tag so WebUI auto-highlights them by color & brightness:
